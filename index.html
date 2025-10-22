@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="description" content="Sreejith - AI-Powered Web Developer specializing in turning ideas into action with 24/7 support, free hosting, and guaranteed online presence.">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sreejith - AI-Powered Web Developer</title>
+    <!-- Load Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Load Inter font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <style>
+        /* Custom styles defined here */
+        body {
+            font-family: 'Inter', sans-serif;
+        }
+        .bg-brand-dark-blue { background-color: #212529; }
+        .text-brand-blue { color: #0d6efd; }
+        .bg-brand-blue { background-color: #0d6efd; }
+        .btn-magenta {
+            background-color: #d63384;
+            color: white;
+            transition: background-color 0.3s ease, transform 0.2s;
+            box-shadow: 0 4px 10px rgba(214, 51, 132, 0.4);
+        }
+        .btn-magenta:hover {
+            background-color: #b32a6d;
+            transform: translateY(-2px);
+        }
+        /* Style for certification logos to slightly lift on hover */
+        .cert-logo {
+            transition: transform 0.3s ease, opacity 0.3s;
+        }
+        .cert-logo:hover {
+            opacity: 1;
+            transform: scale(1.05);
+        }
+    </style>
+</head>
+<body class="bg-white text-gray-800">
+
+    <!-- Top Bar -->
+    <div class="bg-blue-800 text-white py-2 px-4 sm:px-6 lg:px-8">
+        <div class="container mx-auto flex justify-between items-center text-sm" role="region" aria-label="Contact Information and Call to Action">
+            <span>sreejith@neuroboticslabs.de</span>
+            <a href="#contact" class="font-semibold hover:underline rounded-full p-1 -m-1" aria-label="Book a Call with Sreejith">Book a Call</a>
+        </div>
+    </div>
+
+    <!-- Header / Main Navigation -->
+    <header class="bg-white shadow-lg sticky top-0 z-50 rounded-b-xl">
+        <nav class="container mx-auto px-4 sm:px-6 lg:px-8 py-4 flex justify-between items-center">
+            <a href="#home" class="text-2xl font-extrabold text-gray-900 tracking-wider" aria-label="Sreejith - Go to Home section">Sreejith</a>
+            
+            <!-- Desktop Navigation -->
+            <div class="hidden md:flex items-center space-x-8" role="navigation" aria-label="Main Website Navigation">
+                <a href="#home" class="text-gray-600 hover:text-blue-600 font-medium transition" aria-label="Navigate to Home section">Home</a>
+                <a href="#about" class="text-gray-600 hover:text-blue-600 font-medium transition" aria-label="Navigate to About Me section">About Me</a>
+                <a href="#blogs" class="text-gray-600 hover:text-blue-600 font-medium transition" aria-label="Navigate to Blogs section">Blogs</a>
+            </div>
+            
+            <div>
+                <a href="#contact" class="bg-brand-blue text-white py-2 px-5 rounded-lg font-semibold hover:bg-blue-700 transition shadow-md" aria-label="Call to action: Start Growing Today">Start Growing Today</a>
+            </div>
+
+            <!-- Mobile Menu Placeholder (Hidden) -->
+        </nav>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section id="home" class="py-16 md:py-24 px-4 bg-gray-50 rounded-b-3xl">
+            <div class="container mx-auto">
+                <div class="flex flex-col md:flex-row items-center gap-12">
+                    <!-- Left Column (Content) -->
+                    <div class="md:w-1/2">
+                        <span class="inline-block bg-blue-100 text-brand-blue text-sm font-semibold px-3 py-1 rounded-full mb-4 shadow-inner">AI-Powered Web Developer</span>
+                        <h1 class="text-4xl md:text-6xl font-extrabold text-gray-900 mb-6 leading-tight">Turn Ideas Into Action</h1>
+                        <p class="text-xl text-gray-600 mb-6 border-l-4 border-magenta pl-4 italic">"Success is not just about ideas — it's about how fast and effectively you turn them into action. The quicker you adapt and execute, the faster to grow."</p>
+                        <p class="font-bold text-gray-700 mb-8">- Sreejith M.S.</p>
+                        
+                        <!-- Value Propositions -->
+                        <ul class="space-y-4 mb-10">
+                            <li class="flex items-start">
+                                <!-- Checkmark Icon (Lucide check circle) -->
+                                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="w-6 h-6 text-green-500 mr-3 mt-1"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path><polyline points="22 4 12 14.01 9 11.01"></polyline></svg>
+                                <div>
+                                    <span class="font-semibold text-gray-900">24/7 Support</span>
+                                    <p class="text-gray-600 text-sm">Real-time assistance from both human experts and specialized AI agents.</p>
+                                </div>
+                            </li>
+                            <li class="flex items-start">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="w-6 h-6 text-green-500 mr-3 mt-1"><path d="M12 2v20M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"></path></svg>
+                                <div>
+                                    <span class="font-semibold text-gray-900">Free Hosting</span>
+                                    <p class="text-gray-600 text-sm">Enjoy complimentary, high-speed website hosting for your first year.</p>
+                                </div>
+                            </li>
+                            <li class="flex items-start">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="w-6 h-6 text-green-500 mr-3 mt-1"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path></svg>
+                                <div>
+                                    <span class="font-semibold text-gray-900">Guaranteed Online Presence</span>
+                                    <p class="text-gray-600 text-sm">Professional setup ensures visibility and performance from day one.</p>
+                                </div>
+                            </li>
+                        </ul>
+                        
+                        <a href="#contact" class="btn-magenta py-3 px-8 rounded-full font-semibold text-lg inline-block shadow-xl" aria-label="Call to action: Get Started Today">Get Started Today &rarr;</a>
+                    </div>
+                    
+                    <!-- Right Column (Image) -->
+                    <div class="md:w-1/2 flex justify-center mt-10 md:mt-0 relative">
+                        <div class="bg-white p-6 rounded-3xl shadow-2xl relative border-4 border-brand-blue transition-transform duration-500 hover:rotate-2">
+                            <!-- Personal Photo - Replace with your actual photo -->
+                            <img src="assets/images/sreejith-photo.jpg" 
+                                 alt="Portrait of Sreejith M.S., an AI-Powered Web Developer, smiling confidently" 
+                                 class="rounded-2xl max-w-full h-auto object-cover"
+                                 style="aspect-ratio: 4/5; width: 100%; max-width: 400px; height: auto;">
+                            
+                            <!-- Simple decorative badge -->
+                            <div class="absolute bottom-0 right-0 transform translate-x-4 translate-y-4 bg-yellow-400 text-gray-900 font-bold px-4 py-2 rounded-full shadow-xl rotate-3 text-sm">
+                                🚀 AI-Accelerated
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Stats Section -->
+        <section class="bg-brand-dark-blue text-white py-12">
+            <div class="container mx-auto px-4">
+                <div class="grid grid-cols-2 md:grid-cols-4 gap-8 text-center">
+                    <div>
+                        <p class="text-4xl md:text-5xl font-extrabold text-blue-400">35,000+</p>
+                        <p class="text-gray-400 text-sm md:text-base">Hours of Experience</p>
+                    </div>
+                    <div>
+                        <p class="text-4xl md:text-5xl font-extrabold text-blue-400">100+</p>
+                        <p class="text-gray-400 text-sm md:text-base">Clients Worldwide</p>
+                    </div>
+                    <div>
+                        <p class="text-4xl md:text-5xl font-extrabold text-blue-400">370+</p>
+                        <p class="text-gray-400 text-sm md:text-base">Projects Completed</p>
+                    </div>
+                    <div>
+                        <p class="text-4xl md:text-5xl font-extrabold text-blue-400">25+</p>
+                        <p class="text-gray-400 text-sm md:text-base">Certifications</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Certified Excellence Section -->
+        <section class="py-16 md:py-24 px-4 bg-white">
+            <div class="container mx-auto text-center">
+                <h2 class="text-3xl md:text-4xl font-extrabold text-gray-900 mb-3">Certified Excellence</h2>
+                <p class="text-gray-600 mb-12 max-w-3xl mx-auto text-lg">From Top Universities and Industry Giants. My skills are backed by certifications from the world's leading institutions, guaranteeing competence and cutting-edge knowledge.</p>
+                <div class="flex flex-wrap justify-center items-center gap-x-12 gap-y-6">
+                    <!-- Placeholder images for logos with enhanced styling -->
+                    <img src="https://placehold.co/150x50/f0f0f0/333?text=University" alt="Top University Certification Logo" class="h-10 grayscale opacity-70 cert-logo">
+                    <img src="https://placehold.co/150x50/f0f0f0/333?text=Google+Certified" alt="Google Certification Logo" class="h-10 grayscale opacity-70 cert-logo">
+                    <img src="https://placehold.co/150x50/f0f0f0/333?text=HubSpot" alt="HubSpot Certification Logo" class="h-10 grayscale opacity-70 cert-logo">
+                    <img src="https://placehold.co/150x50/f0f0f0/333?text=SEMrush" alt="SEMrush Certification Logo" class="h-10 grayscale opacity-70 cert-logo">
+                    <img src="https://placehold.co/150x50/f0f0f0/333?text=Microsoft" alt="Microsoft Certification Logo" class="h-10 grayscale opacity-70 cert-logo">
+                </div>
+                <div class="mt-12">
+                    <a href="#contact" class="text-brand-blue hover:text-blue-700 font-semibold inline-flex items-center group transition">
+                        View All 25+ Certifications 
+                        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="ml-2 transition-transform group-hover:translate-x-1"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Me Section Placeholder -->
+        <section id="about" class="py-16 md:py-24 px-4 bg-gray-100 rounded-t-3xl">
+            <div class="container mx-auto text-center">
+                <span class="text-sm font-semibold uppercase text-brand-blue mb-2 block">My Story</span>
+                <h2 class="text-3xl md:text-4xl font-extrabold text-gray-900 mb-6">More Than Just a Developer</h2>
+                <p class="text-lg text-gray-600 max-w-4xl mx-auto">
+                    This is where you can add a detailed paragraph about your background, your philosophy on web development, 
+                    and how your unique blend of human insight and AI tools delivers superior results for your clients.
+                </p>
+                <a href="#contact" class="btn-magenta mt-8 py-3 px-8 rounded-full font-semibold inline-block">Connect with Me</a>
+            </div>
+        </section>
+
+        <!-- Contact Section Placeholder -->
+        <section id="contact" class="py-16 md:py-24 px-4 bg-white">
+            <div class="container mx-auto max-w-2xl text-center border p-8 md:p-12 rounded-2xl shadow-xl">
+                <h2 class="text-3xl md:text-4xl font-extrabold text-gray-900 mb-3">Ready to Grow?</h2>
+                <p class="text-lg text-gray-600 mb-8">Let's turn your idea into a successful online presence. Book a free 15-minute consultation call now.</p>
+                <a href="mailto:sreejith@neuroboticslabs.de" class="bg-green-500 text-white py-3 px-8 rounded-full font-semibold text-lg hover:bg-green-600 transition inline-block shadow-md">
+                    Email Me Now
+                </a>
+            </div>
+        </section>
+        
+    </main>
+    
+    <!-- Footer -->
+    <footer class="bg-brand-dark-blue border-t py-8 px-4 rounded-t-xl">
+        <div class="container mx-auto text-center text-gray-400" role="contentinfo">
+            <p>&copy; 2025 Sreejith M.S. All Rights Reserved. Built with AI-Powered Precision.</p>
+            <div class="flex justify-center space-x-4 mt-3">
+                <a href="#" class="hover:text-white transition">Privacy Policy</a>
+                <span class="text-gray-600">|</span>
+                <a href="#" class="hover:text-white transition">Terms of Service</a>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>
